@@ -47,7 +47,7 @@ class FurnitureRetrieval:
     def retrieve(
         self,
         missing_items: list[dict[str, Any]],
-        catalog: str | Path | pd.DataFrame = "furniture_processed.csv",
+        catalog: str | Path | pd.DataFrame = "furniture_data.csv",
         room_type: str = "",
         design_context: dict[str, Any] | None = None,
         top_k: int = 5,
@@ -100,7 +100,7 @@ class FurnitureRetrieval:
     def retrieve_as_list(
         self,
         missing_items: list[dict[str, Any]],
-        catalog: str | Path | pd.DataFrame = "furniture_processed.csv",
+        catalog: str | Path | pd.DataFrame = "furniture_data.csv",
         room_type: str = "",
         design_context: dict[str, Any] | None = None,
         top_k: int = 5,
