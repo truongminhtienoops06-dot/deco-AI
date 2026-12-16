@@ -14,16 +14,16 @@ P12,Ghế bàn ăn | ADSLEV (JYSK),Chair,1990000,raw_pictures/chair_1.jpg,https:
 P13,Ghế bàn ăn | KOKKEDAL (JYSK),Chair,1990000,raw_pictures/chair_2.jpg,https://jysk.vn/ghe-ban-an-kokkedal-kim-loai-vai-polyester-xam-soi-r52xs53xc82cm,52.0,84.0,,54.0,Minimalist
 P14,Ghế bàn ăn | PURHUS (JYSK),Chair,2490000,raw_pictures/chair_3.webp,https://jysk.vn/ghe-ban-an-purhus-kim-loai-vai-polyester-xam-den-r59xs58xc84cm,59.0,84.0,,58.0,Minimalist
 P15,Ghế bàn ăn | SOTTRUP (JYSK),Chair,2990000,raw_pictures/chair_4.webp,https://jysk.vn/ghe-ban-an-sottrup-vai-polyester-kim-loai-be-den-r56-5xs60xc82-5cm,56.5,82.5,,60.0,Scandinavian
-P16,Bàn cafe | RAVNSBJERG (JYSK),Table,3990000,raw_pictures/table_1.jpg,https://jysk.vn/ban-cafe-ravnsbjerg-go-cong-nghiep-mau-tu-nhien-r90xs90xc35cm,90.0,35.0,,,Minimalist
-P17,Bàn cafe | DOKKEDAL (JYSK),Table,2990000,raw_pictures/table_2.jpg,https://jysk.vn/ban-cafe-dokkedal-kim-loai-go-cong-nghiep-xam-den-r75xd115xc45cm,75.0,45.0,,115.0,Minimalist
-P18,Bàn cafe | KLARSKOV (JYSK),Table,6900000,raw_pictures/table_3.webp,https://jysk.vn/ban-cafe-klarskov-go-cong-nghiep-mau-soi-r60xd110xc45cm,60.0,45.0,,110.0,Minimalist
-P19,Bàn cafe | LISBJERG (JYSK),Table,3990000,raw_pictures/table_4.webp,https://jysk.vn/ban-cafe-lisbjerg-go-cong-nghiep-mau-soi-r60xd107xc45cm,60.0,45.0,,107.0,Minimalist
-P20,Bàn cafe | AABENRAA (JYSK),Table,4490000,raw_pictures/table_5.webp,https://jysk.vn/ban-cafe-aabenraa-kim-loai-go-cong-nghiep-mau-soi-den-r60xd110xc45-47cm,60.0,47.0,,110.0,Minimalist
-P21,Bàn cafe | NIELSHAVE (JYSK),Table,2490000,raw_pictures/table_6.webp,https://jysk.vn/ban-cafe-nielshave-go-cong-nghiep-van-da-cam-thach-o70xc45cm,70.0,45.0,,,Minimalist
-P22,Bàn cafe | VEDDE (JYSK),Table,2990000,raw_pictures/table_7.webp,https://jysk.vn/ban-cafe-vedde-go-cong-nghiep-mau-soi-dam-r60xd110xc45cm,110.0,45.0,,60.0,Minimalist
-P23,Bàn cafe | LUNDEBORG (JYSK),Table,2990000,raw_pictures/table_8.jpg,https://jysk.vn/ban-cafe-lundeborg-go-cong-nghiep-mau-da-cam-thach-r67xd84xc42cm,68.0,42.0,,85.0,Minimalist
-P24,Bàn cafe | LYNGVIG (JYSK),Table,5900000,raw_pictures/table_9.jpg,https://jysk.vn/ban-cafe-lyngvig-go-cong-nghiep-mau-soi-r60xd110xc45cm,60.0,45.0,,110.0,Minimalist
-P25,Bàn cafe | LYDUM (JYSK),Table,5900000,raw_pictures/table_10.jpg,https://jysk.vn/ban-cafe-lydum-xi-mang-be-xam-o60xc40cm,,40.0,60.0,,Minimalist
+P16,Bàn cafe | RAVNSBJERG (JYSK),coffee_table,3990000,raw_pictures/table_1.jpg,https://jysk.vn/ban-cafe-ravnsbjerg-go-cong-nghiep-mau-tu-nhien-r90xs90xc35cm,90.0,35.0,,,Minimalist
+P17,Bàn cafe | DOKKEDAL (JYSK),coffee_table,2990000,raw_pictures/table_2.jpg,https://jysk.vn/ban-cafe-dokkedal-kim-loai-go-cong-nghiep-xam-den-r75xd115xc45cm,75.0,45.0,,115.0,Minimalist
+P18,Bàn cafe | KLARSKOV (JYSK),coffee_table,6900000,raw_pictures/table_3.webp,https://jysk.vn/ban-cafe-klarskov-go-cong-nghiep-mau-soi-r60xd110xc45cm,60.0,45.0,,110.0,Minimalist
+P19,Bàn cafe | LISBJERG (JYSK),coffee_table,3990000,raw_pictures/table_4.webp,https://jysk.vn/ban-cafe-lisbjerg-go-cong-nghiep-mau-soi-r60xd107xc45cm,60.0,45.0,,107.0,Minimalist
+P20,Bàn cafe | AABENRAA (JYSK),coffee_table,4490000,raw_pictures/table_5.webp,https://jysk.vn/ban-cafe-aabenraa-kim-loai-go-cong-nghiep-mau-soi-den-r60xd110xc45-47cm,60.0,47.0,,110.0,Minimalist
+P21,Bàn cafe | NIELSHAVE (JYSK),coffee_table,2490000,raw_pictures/table_6.webp,https://jysk.vn/ban-cafe-nielshave-go-cong-nghiep-van-da-cam-thach-o70xc45cm,70.0,45.0,,,Minimalist
+P22,Bàn cafe | VEDDE (JYSK),coffee_table,2990000,raw_pictures/table_7.webp,https://jysk.vn/ban-cafe-vedde-go-cong-nghiep-mau-soi-dam-r60xd110xc45cm,110.0,45.0,,60.0,Minimalist
+P23,Bàn cafe | LUNDEBORG (JYSK),coffee_table,2990000,raw_pictures/table_8.jpg,https://jysk.vn/ban-cafe-lundeborg-go-cong-nghiep-mau-da-cam-thach-r67xd84xc42cm,68.0,42.0,,85.0,Minimalist
+P24,Bàn cafe | LYNGVIG (JYSK),coffee_table,5900000,raw_pictures/table_9.jpg,https://jysk.vn/ban-cafe-lyngvig-go-cong-nghiep-mau-soi-r60xd110xc45cm,60.0,45.0,,110.0,Minimalist
+P25,Bàn cafe | LYDUM (JYSK),coffee_table,5900000,raw_pictures/table_10.jpg,https://jysk.vn/ban-cafe-lydum-xi-mang-be-xam-o60xc40cm,,40.0,60.0,,Minimalist
 P26,Tranh bình hoa W FLOW,Decor,1580000,raw_pictures/decor_6.jpg,https://nhaxinh.com/san-pham/tranh-binh-hoa-w-flow/,60.0,60.0,,,Noel
 P27,Tranh chép sơn dầu SAVIO,Decor,10340000,raw_pictures/decor_7.jpg,https://nhaxinh.com/san-pham/tranh-chep-son-dau-savio/,198.0,158.0,,,Classic Luxury
 P28,Tranh con chim 2As,Decor,4700000,raw_pictures/decor_8.jpg,https://nhaxinh.com/san-pham/tranh-con-chim-2as-60x90-158961c/,60.0,90.0,,3.0,Minimalist

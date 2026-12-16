@@ -10,7 +10,8 @@
       "name": "Oak Coffee Table",
       "category": "coffee_table",
       "style": "Minimalist",
-      "color": "wood"
+      "color": "wood",
+      "price_vnd": 2500000
     }
   },
   {

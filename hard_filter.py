@@ -92,7 +92,6 @@ def hard_filter_furniture(
 if __name__ == "__main__":
     furniture_df = load_furniture("furniture_data.csv")
     print(f"Tổng số sản phẩm: {len(furniture_df)}")
-    
-"""ví dụ"""
-res = hard_filter_furniture(furniture_df, budget=7_000_000)
-print(res[["Product_id", "Name", "Category", "Price_vnd", "style"]])
+
+    res = hard_filter_furniture(furniture_df, budget=7_000_000)
+    print(res[["Product_id", "Name", "Category", "Price_vnd", "style"]])
