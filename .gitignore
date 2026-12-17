@@ -6,3 +6,8 @@ __pycache__/
 .venv/
 venv/
 env/
+Depth_Estimation/results/pexels-artbovich-6782343_depth.npy
+Depth_Estimation/results/pexels-artbovich-6890406_depth.npy
+Depth_Estimation/results/pexels-hson-34538285_depth.npy
+Depth_Estimation/results/pexels-hson-34558085_depth.npy
+Depth_Estimation/results/pexels-quang-nguyen-vinh-222549-33326579_depth.npy
