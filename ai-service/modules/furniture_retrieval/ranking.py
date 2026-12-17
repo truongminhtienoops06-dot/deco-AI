@@ -3,7 +3,7 @@ from typing import Any
 
 def rank_candidates(
     scored_items: list[dict[str, Any]],
-    top_k: int = 5,
+    top_k: int = 3,
     preferred_style: str = "",
     preferred_colors: list[str] | None = None,
 ) -> list[dict[str, Any]]:

@@ -41,8 +41,7 @@ class FurnitureRetrieval:
         mask = df[cat_col].astype(str).str.lower().apply(
             lambda v: target_space in v.replace("_", " ") or target_slug in v.replace(" ", "_")
         )
-        matched = df[mask]
-        return matched if not matched.empty else df
+        return df[mask]
 
     def retrieve(
         self,
@@ -50,7 +49,7 @@ class FurnitureRetrieval:
         catalog: str | Path | pd.DataFrame = "furniture_data.csv",
         room_type: str = "",
         design_context: dict[str, Any] | None = None,
-        top_k: int = 5,
+        top_k: int = 3,
     ) -> dict[str, list[dict[str, Any]]]:
         catalog_df = load_locked_catalog(catalog)
         if catalog_df.empty:
@@ -103,7 +102,7 @@ class FurnitureRetrieval:
         catalog: str | Path | pd.DataFrame = "furniture_data.csv",
         room_type: str = "",
         design_context: dict[str, Any] | None = None,
-        top_k: int = 5,
+        top_k: int = 3,
     ) -> list[dict[str, Any]]:
         grouped = self.retrieve(
             missing_items=missing_items,
