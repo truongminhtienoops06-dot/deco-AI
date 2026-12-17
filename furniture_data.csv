@@ -1,6 +1,6 @@
 Product_id,Name,Category,Price_vnd,image_path,product_url,Width(cm),Height(cm),diameter(cm),Depth/length(cm),style
 P01,Cây đèn trang trí | HEIMDAL (JYSK),lamp,999000,raw_pictures/decor_1.webp,https://jysk.vn/cay-den-trang-tri-heimdal-kim-loai-nhua-den-c80cm-128led,,80.0,,,Minimalist
-P02,Cây trang trí | KVASER (JYSK),plant,249000,raw_pictures/decor_2.webp,https://jysk.vn/cay-trang-tri-kvaser-nhua-pe-soi-gai-xanh-la-o14xc36cm,,36.0,14.0,,Scandinavian
+P02,Cây trang trí | KVASER (JYSK),decor,249000,raw_pictures/decor_2.webp,https://jysk.vn/cay-trang-tri-kvaser-nhua-pe-soi-gai-xanh-la-o14xc36cm,,36.0,14.0,,Scandinavian
 P03,Vòng quấn trang trí | DIOPTAS (JYSK),decor,599000,raw_pictures/decor_3.webp,https://jysk.vn/vong-quan-trang-tri-dioptas-nhua-mau-vang-o30xc9cm,,9.0,30.0,,Scandinavian
 P04,Giỏ đa năng | GUSTAV (JYSK),decor,249000,raw_pictures/decor_4.jpg,https://jysk.vn/gio-da-nang-gustav-soi-coi-mau-tu-nhien-r26xd18xc13cm,26.0,13.0,,18.0,Scandinavian
 P05,Cây treo quần áo | FELSTED (JYSK),decor,999000,raw_pictures/decor_5.webp,https://jysk.vn/cay-treo-quan-ao-felsted-tre-mau-tu-nhien-r57xs57xc160cm,57.0,160.0,,57.0,Minimalist
@@ -39,13 +39,13 @@ P37,Tủ tivi roma,storage,7500001,raw_pictures/storage_2.webp,https://nhaxinh.c
 P38,Tủ tivi VICTORIA II,storage,36500000,raw_pictures/storage_3.webp,https://nhaxinh.com/san-pham/tu-tivi-victoria-ii/,180.0,46.0,,44.5,Scandinavian
 P39,Kệ tivi KH AT,storage,37990000,raw_pictures/storage_4.jpg,https://nhaxinh.com/san-pham/ke-tivi-kh-at/,198.0,65.0,,50.0,Classic Luxury
 P40,Tủ tivi Maxine,storage,28830000,raw_pictures/storage_5.jpg,https://nhaxinh.com/san-pham/tu-tivi-maxine/,180.0,60.0,,45.0,Modern
-P41,Cây thông noel,plant,2990000,raw_pictures/decor_16.jpg,https://jysk.vn/cay-thong-noel-nidud-nhua-kim-loai-xanh-la-o124xc210cm,,210.0,124.0,,Scandinavian
-P42,Cây đèn trang trí,plant,1990000,raw_pictures/decor_17.webp,https://jysk.vn/cay-den-trang-tri-sodalit-dong-nhua-den-c150cm-450led,,150.0,,,Minimalist
+P41,Cây thông noel,decor,2990000,raw_pictures/decor_16.jpg,https://jysk.vn/cay-thong-noel-nidud-nhua-kim-loai-xanh-la-o124xc210cm,,210.0,124.0,,Scandinavian
+P42,Cây đèn trang trí,decor,1990000,raw_pictures/decor_17.webp,https://jysk.vn/cay-den-trang-tri-sodalit-dong-nhua-den-c150cm-450led,,150.0,,,Minimalist
 P43,Thần lùn giáng sinh,decor,449000,raw_pictures/decor_18.jpg,https://jysk.vn/than-lun-giang-sinh-glaser-vai-polyester-xam-c115cm,,115.0,,,Scandinavian
 P44,Ông già noel,decor,1990000,raw_pictures/decor_19.webp,https://jysk.vn/ong-gia-noel-hornsten-polyethylene-polyester-nhieu-mau-r44xd25xc80cm,44.0,80.0,,25.0,Noel
 P45,Thần lùn giáng sinh (đỏ/xanh),decor,649000,raw_pictures/decor_20.webp,https://jysk.vn/than-lun-giang-sinh-kulde-vai-polyester-do-xanh-la-r22xd12xc60-80cm,22.0,80.0,,12.0,Noel
-P46,Chậu cây thông noel nhỏ,plant,349000,raw_pictures/decor_21.webp,https://jysk.vn/cay-thong-noel-muninn-xi-mang-sat-xanh-la-nau-o13xc48cm,,48.0,13.0,,Scandinavian
-P47,Cây thông noel,plant,1190000,raw_pictures/decor_22.webp,https://jysk.vn/cay-thong-noel-fenrir-nhua-pe-soi-gai-xanh-la-o35xc90cm,,90.0,35.0,,Scandinavian
-P48,Cây trang trí,plant,899000,raw_pictures/decor_23.webp,https://jysk.vn/cay-trang-tri-grendal-nhua-xanh-la-o32xc70cm-40led,,70.0,32.0,,Scandinavian
-P49,Cây trang trí,plant,999000,raw_pictures/decor_24.webp,https://jysk.vn/cay-trang-tri-grane-xanh-kem-den-led-c65cm,,65.0,,,Noel
+P46,Chậu cây thông noel nhỏ,decor,349000,raw_pictures/decor_21.webp,https://jysk.vn/cay-thong-noel-muninn-xi-mang-sat-xanh-la-nau-o13xc48cm,,48.0,13.0,,Scandinavian
+P47,Cây thông noel,decor,1190000,raw_pictures/decor_22.webp,https://jysk.vn/cay-thong-noel-fenrir-nhua-pe-soi-gai-xanh-la-o35xc90cm,,90.0,35.0,,Scandinavian
+P48,Cây trang trí,decor,899000,raw_pictures/decor_23.webp,https://jysk.vn/cay-trang-tri-grendal-nhua-xanh-la-o32xc70cm-40led,,70.0,32.0,,Scandinavian
+P49,Cây trang trí,decor,999000,raw_pictures/decor_24.webp,https://jysk.vn/cay-trang-tri-grane-xanh-kem-den-led-c65cm,,65.0,,,Noel
 P50,Vòng quấn trang trí,decor,599000,raw_pictures/decor_25.webp,https://jysk.vn/vong-quan-trang-tri-fenris-nhua-xanh-la-o40xc7cm,,7.0,40.0,,Noel
