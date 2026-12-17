@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-pu-ca-adryan-163345030-35229095_depth.npy",
     "depth_visual_path": "results\\pexels-pu-ca-adryan-163345030-35229095_depth.png",
-    "depth_min": 0.4032711982727051,
-    "depth_max": 9.309630393981934,
-    "processing_time_seconds": 2.21,
+    "depth_min": 0.4031079411506653,
+    "depth_max": 9.309698104858398,
+    "processing_time_seconds": 5.283,
     "status": "success"
 }

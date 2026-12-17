@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-hakimsatoso-3634740_depth.npy",
     "depth_visual_path": "results\\pexels-hakimsatoso-3634740_depth.png",
-    "depth_min": -0.07302965968847275,
-    "depth_max": 7.565134048461914,
-    "processing_time_seconds": 4.758,
+    "depth_min": -0.07322413474321365,
+    "depth_max": 7.562315940856934,
+    "processing_time_seconds": 9.454,
     "status": "success"
 }

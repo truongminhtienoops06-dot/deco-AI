@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-d-c-dao-447174024-15456211_depth.npy",
     "depth_visual_path": "results\\pexels-d-c-dao-447174024-15456211_depth.png",
-    "depth_min": 0.45088571310043335,
-    "depth_max": 6.295370578765869,
-    "processing_time_seconds": 4.43,
+    "depth_min": 0.45073428750038147,
+    "depth_max": 6.2950639724731445,
+    "processing_time_seconds": 8.6,
     "status": "success"
 }

@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-the-ghazi-2152398165-36353300_depth.npy",
     "depth_visual_path": "results\\pexels-the-ghazi-2152398165-36353300_depth.png",
-    "depth_min": 0.07626323401927948,
-    "depth_max": 6.187637805938721,
-    "processing_time_seconds": 5.213,
+    "depth_min": 0.07628553360700607,
+    "depth_max": 6.1876678466796875,
+    "processing_time_seconds": 8.279,
     "status": "success"
 }

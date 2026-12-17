@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-cheng-shi-song-427082720-40142154_depth.npy",
     "depth_visual_path": "results\\pexels-cheng-shi-song-427082720-40142154_depth.png",
-    "depth_min": 0.02784915640950203,
-    "depth_max": 8.969415664672852,
-    "processing_time_seconds": 7.416,
+    "depth_min": 0.028786899521946907,
+    "depth_max": 8.97800064086914,
+    "processing_time_seconds": 8.672,
     "status": "success"
 }

@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-shaza-jocarlos-841367558-39733040_depth.npy",
     "depth_visual_path": "results\\pexels-shaza-jocarlos-841367558-39733040_depth.png",
-    "depth_min": 0.5356385111808777,
-    "depth_max": 7.997937202453613,
-    "processing_time_seconds": 3.499,
+    "depth_min": 0.535687267780304,
+    "depth_max": 7.997169017791748,
+    "processing_time_seconds": 7.206,
     "status": "success"
 }

@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-l-ng-studio-3030613-16648046_depth.npy",
     "depth_visual_path": "results\\pexels-l-ng-studio-3030613-16648046_depth.png",
-    "depth_min": 0.10842923074960709,
-    "depth_max": 8.287904739379883,
-    "processing_time_seconds": 3.369,
+    "depth_min": 0.10856804251670837,
+    "depth_max": 8.292417526245117,
+    "processing_time_seconds": 8.924,
     "status": "success"
 }

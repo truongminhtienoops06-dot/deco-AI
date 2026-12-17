@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-sherine-197682976-37044770_depth.npy",
     "depth_visual_path": "results\\pexels-sherine-197682976-37044770_depth.png",
-    "depth_min": 0.09390255808830261,
-    "depth_max": 8.489189147949219,
-    "processing_time_seconds": 4.993,
+    "depth_min": 0.09419533610343933,
+    "depth_max": 8.488941192626953,
+    "processing_time_seconds": 7.105,
     "status": "success"
 }

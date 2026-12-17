@@ -11,8 +11,8 @@
     ],
     "depth_map_path": "results\\pexels-quang-nguyen-vinh-222549-33326579_depth.npy",
     "depth_visual_path": "results\\pexels-quang-nguyen-vinh-222549-33326579_depth.png",
-    "depth_min": 0.7322190403938293,
-    "depth_max": 7.660690784454346,
-    "processing_time_seconds": 5.978,
+    "depth_min": 0.7322922945022583,
+    "depth_max": 7.660442352294922,
+    "processing_time_seconds": 10.515,
     "status": "success"
 }
