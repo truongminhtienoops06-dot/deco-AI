@@ -1,0 +1,811 @@
+{
+  "anh": "upload_03-1.jpg",
+  "prompt": "Thiết kế lại phòng khách phong cách tối giản, ngân sách 10 triệu",
+  "mode": "full_redesign",
+  "style": "Minimalist",
+  "budget": 10000000,
+  "room_type": "phong_khach",
+  "actions": {
+    "add": [
+      "sofa",
+      "coffee_table",
+      "chair",
+      "lamp",
+      "storage",
+      "decor"
+    ],
+    "replace": [],
+    "preserve": [],
+    "remove": [
+      "decor",
+      "sofa",
+      "lamp",
+      "coffee_table",
+      "chair"
+    ]
+  },
+  "detected_categories": [
+    "decor",
+    "sofa",
+    "lamp",
+    "coffee_table",
+    "chair"
+  ],
+  "step1": {
+    "anh": "upload_03-1.jpg",
+    "phong": "phong_khach",
+    "do_tin_cay_phong": 0.913,
+    "so_noi_that": 12,
+    "chi_tiet": {
+      "Decoration": 1,
+      "Plant": 4,
+      "Sofa": 2,
+      "Lamp": 1,
+      "Table": 1,
+      "Curtain": 1,
+      "Chair#Stool": 1,
+      "Door": 1
+    },
+    "danh_sach": [
+      {
+        "ten": "Decoration",
+        "loai": "Decoration",
+        "do_tin_cay": 0.671,
+        "bbox": [
+          390.2,
+          983.1,
+          640.5,
+          1526.7
+        ]
+      },
+      {
+        "ten": "Plant 1",
+        "loai": "Plant",
+        "do_tin_cay": 0.264,
+        "bbox": [
+          721.2,
+          879.8,
+          966.6,
+          1262.2
+        ]
+      },
+      {
+        "ten": "Plant 2",
+        "loai": "Plant",
+        "do_tin_cay": 0.633,
+        "bbox": [
+          731.8,
+          896.7,
+          970.5,
+          1642.4
+        ]
+      },
+      {
+        "ten": "Sofa 1",
+        "loai": "Sofa",
+        "do_tin_cay": 0.321,
+        "bbox": [
+          911.8,
+          1441.9,
+          1157.1,
+          1601.1
+        ]
+      },
+      {
+        "ten": "Lamp",
+        "loai": "Lamp",
+        "do_tin_cay": 0.794,
+        "bbox": [
+          895.8,
+          415.6,
+          1428.9,
+          770.3
+        ]
+      },
+      {
+        "ten": "Plant 3",
+        "loai": "Plant",
+        "do_tin_cay": 0.398,
+        "bbox": [
+          1099.6,
+          1065.6,
+          1343.9,
+          1463.7
+        ]
+      },
+      {
+        "ten": "Plant 4",
+        "loai": "Plant",
+        "do_tin_cay": 0.814,
+        "bbox": [
+          1121.7,
+          1392.2,
+          1339.5,
+          1674.6
+        ]
+      },
+      {
+        "ten": "Table",
+        "loai": "Table",
+        "do_tin_cay": 0.321,
+        "bbox": [
+          1288.1,
+          1372.9,
+          1491.4,
+          1579.0
+        ]
+      },
+      {
+        "ten": "Curtain",
+        "loai": "Curtain",
+        "do_tin_cay": 0.697,
+        "bbox": [
+          1368.0,
+          932.6,
+          1613.4,
+          1472.5
+        ]
+      },
+      {
+        "ten": "Chair#Stool",
+        "loai": "Chair#Stool",
+        "do_tin_cay": 0.259,
+        "bbox": [
+          1444.5,
+          1364.7,
+          1594.6,
+          1579.7
+        ]
+      },
+      {
+        "ten": "Door",
+        "loai": "Door",
+        "do_tin_cay": 0.422,
+        "bbox": [
+          1717.6,
+          1023.6,
+          1754.7,
+          1570.2
+        ]
+      },
+      {
+        "ten": "Sofa 2",
+        "loai": "Sofa",
+        "do_tin_cay": 0.768,
+        "bbox": [
+          1526.5,
+          1486.8,
+          2120.5,
+          2011.4
+        ]
+      }
+    ]
+  },
+  "filtered_count": 20,
+  "ranked_candidates": [
+    {
+      "category": "sofa",
+      "rank": 1,
+      "final_score": 0.424715,
+      "clip_score": 0.394715,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P09",
+        "Name": "Ghế bành | ANDRUP (JYSK)",
+        "Category": "sofa",
+        "Price_vnd": 7900000,
+        "image_path": "raw_pictures/sofa_2.jpg",
+        "product_url": "https://jysk.vn/ghe-banh-andrup-vai-polyester-nau-r74xs73xc75cm",
+        "Width(cm)": 74.0,
+        "Height(cm)": 75.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 73.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "coffee_table",
+      "rank": 1,
+      "final_score": 0.489863,
+      "clip_score": 0.459863,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P22",
+        "Name": "Bàn cafe | VEDDE (JYSK)",
+        "Category": "coffee_table",
+        "Price_vnd": 2990000,
+        "image_path": "raw_pictures/table_7.webp",
+        "product_url": "https://jysk.vn/ban-cafe-vedde-go-cong-nghiep-mau-soi-dam-r60xd110xc45cm",
+        "Width(cm)": 110.0,
+        "Height(cm)": 45.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 60.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "coffee_table",
+      "rank": 2,
+      "final_score": 0.489669,
+      "clip_score": 0.459669,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P20",
+        "Name": "Bàn cafe | AABENRAA (JYSK)",
+        "Category": "coffee_table",
+        "Price_vnd": 4490000,
+        "image_path": "raw_pictures/table_5.webp",
+        "product_url": "https://jysk.vn/ban-cafe-aabenraa-kim-loai-go-cong-nghiep-mau-soi-den-r60xd110xc45-47cm",
+        "Width(cm)": 60.0,
+        "Height(cm)": 47.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 110.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "coffee_table",
+      "rank": 3,
+      "final_score": 0.4879,
+      "clip_score": 0.4579,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P17",
+        "Name": "Bàn cafe | DOKKEDAL (JYSK)",
+        "Category": "coffee_table",
+        "Price_vnd": 2990000,
+        "image_path": "raw_pictures/table_2.jpg",
+        "product_url": "https://jysk.vn/ban-cafe-dokkedal-kim-loai-go-cong-nghiep-xam-den-r75xd115xc45cm",
+        "Width(cm)": 75.0,
+        "Height(cm)": 45.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 115.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "chair",
+      "rank": 1,
+      "final_score": 0.470318,
+      "clip_score": 0.440318,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P14",
+        "Name": "Ghế bàn ăn | PURHUS (JYSK)",
+        "Category": "chair",
+        "Price_vnd": 2490000,
+        "image_path": "raw_pictures/chair_3.webp",
+        "product_url": "https://jysk.vn/ghe-ban-an-purhus-kim-loai-vai-polyester-xam-den-r59xs58xc84cm",
+        "Width(cm)": 59.0,
+        "Height(cm)": 84.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 58.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "chair",
+      "rank": 2,
+      "final_score": 0.457212,
+      "clip_score": 0.427212,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P13",
+        "Name": "Ghế bàn ăn | KOKKEDAL (JYSK)",
+        "Category": "chair",
+        "Price_vnd": 1990000,
+        "image_path": "raw_pictures/chair_2.jpg",
+        "product_url": "https://jysk.vn/ghe-ban-an-kokkedal-kim-loai-vai-polyester-xam-soi-r52xs53xc82cm",
+        "Width(cm)": 52.0,
+        "Height(cm)": 84.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 54.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "lamp",
+      "rank": 1,
+      "final_score": 0.418687,
+      "clip_score": 0.388687,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P01",
+        "Name": "Cây đèn trang trí | HEIMDAL (JYSK)",
+        "Category": "lamp",
+        "Price_vnd": 999000,
+        "image_path": "raw_pictures/decor_1.webp",
+        "product_url": "https://jysk.vn/cay-den-trang-tri-heimdal-kim-loai-nhua-den-c80cm-128led",
+        "Width(cm)": NaN,
+        "Height(cm)": 80.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": NaN,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "storage",
+      "rank": 1,
+      "final_score": 0.405017,
+      "clip_score": 0.375017,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P37",
+        "Name": "Tủ tivi roma",
+        "Category": "storage",
+        "Price_vnd": 7500001,
+        "image_path": "raw_pictures/storage_2.webp",
+        "product_url": "https://nhaxinh.com/san-pham/tu-tivi-roma/",
+        "Width(cm)": 150.0,
+        "Height(cm)": 45.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 45.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "decor",
+      "rank": 1,
+      "final_score": 0.482657,
+      "clip_score": 0.452657,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P35",
+        "Name": "Quả Địa Cầu Trắng / Vàng Lớn",
+        "Category": "decor",
+        "Price_vnd": 4690000,
+        "image_path": "raw_pictures/decor_15.jpg",
+        "product_url": "https://nhaxinh.com/san-pham/qua-dia-cau-trang-vang-lon-15726j/",
+        "Width(cm)": 31.5,
+        "Height(cm)": 47.5,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 25.5,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "decor",
+      "rank": 2,
+      "final_score": 0.458708,
+      "clip_score": 0.428708,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P30",
+        "Name": "Tranh sơn dầu kiến trúc",
+        "Category": "decor",
+        "Price_vnd": 6100001,
+        "image_path": "raw_pictures/decor_10.jpg",
+        "product_url": "https://nhaxinh.com/san-pham/tranh-son-dau-kien-truc-ivoirble-156520c/",
+        "Width(cm)": 90.0,
+        "Height(cm)": 90.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 3.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "decor",
+      "rank": 3,
+      "final_score": 0.438819,
+      "clip_score": 0.408819,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P42",
+        "Name": "Cây đèn trang trí",
+        "Category": "decor",
+        "Price_vnd": 1990000,
+        "image_path": "raw_pictures/decor_17.webp",
+        "product_url": "https://jysk.vn/cay-den-trang-tri-sodalit-dong-nhua-den-c150cm-450led",
+        "Width(cm)": NaN,
+        "Height(cm)": 150.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": NaN,
+        "style": "Minimalist"
+      }
+    }
+  ],
+  "selected_items": [
+    {
+      "category": "coffee_table",
+      "rank": 1,
+      "final_score": 0.489863,
+      "clip_score": 0.459863,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P22",
+        "Name": "Bàn cafe | VEDDE (JYSK)",
+        "Category": "coffee_table",
+        "Price_vnd": 2990000,
+        "image_path": "raw_pictures/table_7.webp",
+        "product_url": "https://jysk.vn/ban-cafe-vedde-go-cong-nghiep-mau-soi-dam-r60xd110xc45cm",
+        "Width(cm)": 110.0,
+        "Height(cm)": 45.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 60.0,
+        "style": "Minimalist"
+      },
+      "price_vnd": 2990000
+    },
+    {
+      "category": "decor",
+      "rank": 1,
+      "final_score": 0.482657,
+      "clip_score": 0.452657,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P35",
+        "Name": "Quả Địa Cầu Trắng / Vàng Lớn",
+        "Category": "decor",
+        "Price_vnd": 4690000,
+        "image_path": "raw_pictures/decor_15.jpg",
+        "product_url": "https://nhaxinh.com/san-pham/qua-dia-cau-trang-vang-lon-15726j/",
+        "Width(cm)": 31.5,
+        "Height(cm)": 47.5,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 25.5,
+        "style": "Minimalist"
+      },
+      "price_vnd": 4690000
+    },
+    {
+      "category": "lamp",
+      "rank": 1,
+      "final_score": 0.418687,
+      "clip_score": 0.388687,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P01",
+        "Name": "Cây đèn trang trí | HEIMDAL (JYSK)",
+        "Category": "lamp",
+        "Price_vnd": 999000,
+        "image_path": "raw_pictures/decor_1.webp",
+        "product_url": "https://jysk.vn/cay-den-trang-tri-heimdal-kim-loai-nhua-den-c80cm-128led",
+        "Width(cm)": NaN,
+        "Height(cm)": 80.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": NaN,
+        "style": "Minimalist"
+      },
+      "price_vnd": 999000
+    }
+  ],
+  "fallback_items": [
+    {
+      "category": "coffee_table",
+      "rank": 2,
+      "final_score": 0.489669,
+      "clip_score": 0.459669,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P20",
+        "Name": "Bàn cafe | AABENRAA (JYSK)",
+        "Category": "coffee_table",
+        "Price_vnd": 4490000,
+        "image_path": "raw_pictures/table_5.webp",
+        "product_url": "https://jysk.vn/ban-cafe-aabenraa-kim-loai-go-cong-nghiep-mau-soi-den-r60xd110xc45-47cm",
+        "Width(cm)": 60.0,
+        "Height(cm)": 47.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 110.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "coffee_table",
+      "rank": 3,
+      "final_score": 0.4879,
+      "clip_score": 0.4579,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P17",
+        "Name": "Bàn cafe | DOKKEDAL (JYSK)",
+        "Category": "coffee_table",
+        "Price_vnd": 2990000,
+        "image_path": "raw_pictures/table_2.jpg",
+        "product_url": "https://jysk.vn/ban-cafe-dokkedal-kim-loai-go-cong-nghiep-xam-den-r75xd115xc45cm",
+        "Width(cm)": 75.0,
+        "Height(cm)": 45.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 115.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "chair",
+      "rank": 2,
+      "final_score": 0.457212,
+      "clip_score": 0.427212,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P13",
+        "Name": "Ghế bàn ăn | KOKKEDAL (JYSK)",
+        "Category": "chair",
+        "Price_vnd": 1990000,
+        "image_path": "raw_pictures/chair_2.jpg",
+        "product_url": "https://jysk.vn/ghe-ban-an-kokkedal-kim-loai-vai-polyester-xam-soi-r52xs53xc82cm",
+        "Width(cm)": 52.0,
+        "Height(cm)": 84.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 54.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "decor",
+      "rank": 2,
+      "final_score": 0.458708,
+      "clip_score": 0.428708,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P30",
+        "Name": "Tranh sơn dầu kiến trúc",
+        "Category": "decor",
+        "Price_vnd": 6100001,
+        "image_path": "raw_pictures/decor_10.jpg",
+        "product_url": "https://nhaxinh.com/san-pham/tranh-son-dau-kien-truc-ivoirble-156520c/",
+        "Width(cm)": 90.0,
+        "Height(cm)": 90.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": 3.0,
+        "style": "Minimalist"
+      }
+    },
+    {
+      "category": "decor",
+      "rank": 3,
+      "final_score": 0.438819,
+      "clip_score": 0.408819,
+      "bonus_score": 0.03,
+      "item": {
+        "Product_id": "P42",
+        "Name": "Cây đèn trang trí",
+        "Category": "decor",
+        "Price_vnd": 1990000,
+        "image_path": "raw_pictures/decor_17.webp",
+        "product_url": "https://jysk.vn/cay-den-trang-tri-sodalit-dong-nhua-den-c150cm-450led",
+        "Width(cm)": NaN,
+        "Height(cm)": 150.0,
+        "diameter(cm)": NaN,
+        "Depth/length(cm)": NaN,
+        "style": "Minimalist"
+      }
+    }
+  ],
+  "candidates_by_category": {
+    "sofa": [
+      {
+        "category": "sofa",
+        "rank": 1,
+        "final_score": 0.424715,
+        "clip_score": 0.394715,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P09",
+          "Name": "Ghế bành | ANDRUP (JYSK)",
+          "Category": "sofa",
+          "Price_vnd": 7900000,
+          "image_path": "raw_pictures/sofa_2.jpg",
+          "product_url": "https://jysk.vn/ghe-banh-andrup-vai-polyester-nau-r74xs73xc75cm",
+          "Width(cm)": 74.0,
+          "Height(cm)": 75.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 73.0,
+          "style": "Minimalist"
+        }
+      }
+    ],
+    "coffee_table": [
+      {
+        "category": "coffee_table",
+        "rank": 1,
+        "final_score": 0.489863,
+        "clip_score": 0.459863,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P22",
+          "Name": "Bàn cafe | VEDDE (JYSK)",
+          "Category": "coffee_table",
+          "Price_vnd": 2990000,
+          "image_path": "raw_pictures/table_7.webp",
+          "product_url": "https://jysk.vn/ban-cafe-vedde-go-cong-nghiep-mau-soi-dam-r60xd110xc45cm",
+          "Width(cm)": 110.0,
+          "Height(cm)": 45.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 60.0,
+          "style": "Minimalist"
+        }
+      },
+      {
+        "category": "coffee_table",
+        "rank": 2,
+        "final_score": 0.489669,
+        "clip_score": 0.459669,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P20",
+          "Name": "Bàn cafe | AABENRAA (JYSK)",
+          "Category": "coffee_table",
+          "Price_vnd": 4490000,
+          "image_path": "raw_pictures/table_5.webp",
+          "product_url": "https://jysk.vn/ban-cafe-aabenraa-kim-loai-go-cong-nghiep-mau-soi-den-r60xd110xc45-47cm",
+          "Width(cm)": 60.0,
+          "Height(cm)": 47.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 110.0,
+          "style": "Minimalist"
+        }
+      },
+      {
+        "category": "coffee_table",
+        "rank": 3,
+        "final_score": 0.4879,
+        "clip_score": 0.4579,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P17",
+          "Name": "Bàn cafe | DOKKEDAL (JYSK)",
+          "Category": "coffee_table",
+          "Price_vnd": 2990000,
+          "image_path": "raw_pictures/table_2.jpg",
+          "product_url": "https://jysk.vn/ban-cafe-dokkedal-kim-loai-go-cong-nghiep-xam-den-r75xd115xc45cm",
+          "Width(cm)": 75.0,
+          "Height(cm)": 45.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 115.0,
+          "style": "Minimalist"
+        }
+      }
+    ],
+    "chair": [
+      {
+        "category": "chair",
+        "rank": 1,
+        "final_score": 0.470318,
+        "clip_score": 0.440318,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P14",
+          "Name": "Ghế bàn ăn | PURHUS (JYSK)",
+          "Category": "chair",
+          "Price_vnd": 2490000,
+          "image_path": "raw_pictures/chair_3.webp",
+          "product_url": "https://jysk.vn/ghe-ban-an-purhus-kim-loai-vai-polyester-xam-den-r59xs58xc84cm",
+          "Width(cm)": 59.0,
+          "Height(cm)": 84.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 58.0,
+          "style": "Minimalist"
+        }
+      },
+      {
+        "category": "chair",
+        "rank": 2,
+        "final_score": 0.457212,
+        "clip_score": 0.427212,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P13",
+          "Name": "Ghế bàn ăn | KOKKEDAL (JYSK)",
+          "Category": "chair",
+          "Price_vnd": 1990000,
+          "image_path": "raw_pictures/chair_2.jpg",
+          "product_url": "https://jysk.vn/ghe-ban-an-kokkedal-kim-loai-vai-polyester-xam-soi-r52xs53xc82cm",
+          "Width(cm)": 52.0,
+          "Height(cm)": 84.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 54.0,
+          "style": "Minimalist"
+        }
+      }
+    ],
+    "lamp": [
+      {
+        "category": "lamp",
+        "rank": 1,
+        "final_score": 0.418687,
+        "clip_score": 0.388687,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P01",
+          "Name": "Cây đèn trang trí | HEIMDAL (JYSK)",
+          "Category": "lamp",
+          "Price_vnd": 999000,
+          "image_path": "raw_pictures/decor_1.webp",
+          "product_url": "https://jysk.vn/cay-den-trang-tri-heimdal-kim-loai-nhua-den-c80cm-128led",
+          "Width(cm)": NaN,
+          "Height(cm)": 80.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": NaN,
+          "style": "Minimalist"
+        }
+      }
+    ],
+    "storage": [
+      {
+        "category": "storage",
+        "rank": 1,
+        "final_score": 0.405017,
+        "clip_score": 0.375017,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P37",
+          "Name": "Tủ tivi roma",
+          "Category": "storage",
+          "Price_vnd": 7500001,
+          "image_path": "raw_pictures/storage_2.webp",
+          "product_url": "https://nhaxinh.com/san-pham/tu-tivi-roma/",
+          "Width(cm)": 150.0,
+          "Height(cm)": 45.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 45.0,
+          "style": "Minimalist"
+        }
+      }
+    ],
+    "decor": [
+      {
+        "category": "decor",
+        "rank": 1,
+        "final_score": 0.482657,
+        "clip_score": 0.452657,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P35",
+          "Name": "Quả Địa Cầu Trắng / Vàng Lớn",
+          "Category": "decor",
+          "Price_vnd": 4690000,
+          "image_path": "raw_pictures/decor_15.jpg",
+          "product_url": "https://nhaxinh.com/san-pham/qua-dia-cau-trang-vang-lon-15726j/",
+          "Width(cm)": 31.5,
+          "Height(cm)": 47.5,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 25.5,
+          "style": "Minimalist"
+        }
+      },
+      {
+        "category": "decor",
+        "rank": 2,
+        "final_score": 0.458708,
+        "clip_score": 0.428708,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P30",
+          "Name": "Tranh sơn dầu kiến trúc",
+          "Category": "decor",
+          "Price_vnd": 6100001,
+          "image_path": "raw_pictures/decor_10.jpg",
+          "product_url": "https://nhaxinh.com/san-pham/tranh-son-dau-kien-truc-ivoirble-156520c/",
+          "Width(cm)": 90.0,
+          "Height(cm)": 90.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": 3.0,
+          "style": "Minimalist"
+        }
+      },
+      {
+        "category": "decor",
+        "rank": 3,
+        "final_score": 0.438819,
+        "clip_score": 0.408819,
+        "bonus_score": 0.03,
+        "item": {
+          "Product_id": "P42",
+          "Name": "Cây đèn trang trí",
+          "Category": "decor",
+          "Price_vnd": 1990000,
+          "image_path": "raw_pictures/decor_17.webp",
+          "product_url": "https://jysk.vn/cay-den-trang-tri-sodalit-dong-nhua-den-c150cm-450led",
+          "Width(cm)": NaN,
+          "Height(cm)": 150.0,
+          "diameter(cm)": NaN,
+          "Depth/length(cm)": NaN,
+          "style": "Minimalist"
+        }
+      }
+    ]
+  },
+  "total_cost": 8679000,
+  "remaining_budget": 1321000,
+  "status": "ready_for_evaluation"
+}
