@@ -1,5 +1,5 @@
 """
-testProject.py - Kiểm thử nhanh các chức năng HIỆN CÓ của dự án InteriorAI.
+checkprogress.py - Kiểm thử nhanh các chức năng HIỆN CÓ của dự án InteriorAI.
 
 Phạm vi kiểm thử (theo đúng những gì đã chạy được ở thời điểm hiện tại):
   1. Step 1 - Room & Furniture Segmentation:
@@ -14,8 +14,8 @@ Phạm vi kiểm thử (theo đúng những gì đã chạy được ở thời 
        - Báo SKIP kèm lý do thay vì làm test fail
 
 Cách chạy:
-    python testProject.py                # chạy đầy đủ, bao gồm Step 1
-    python testProject.py --skip-step1   # bỏ qua chạy lại Step 1, dùng ket_qua.json có sẵn
+    python checkprogress.py                # chạy đầy đủ, bao gồm Step 1
+    python checkprogress.py --skip-step1   # bỏ qua chạy lại Step 1, dùng ket_qua.json có sẵn
 
 Kết quả: in PASS / FAIL / SKIP cho từng hạng mục và trả exit code 1 nếu có FAIL.
 """
@@ -120,9 +120,12 @@ def validate_step1_results() -> str:
         out_img = STEP1_OUT_DIR / f"{Path(rec['anh']).stem}.jpg"
         assert_true(out_img.is_file(), f"Thiếu ảnh kết quả: {out_img.name}")
 
-        # Thứ tự từ trái qua phải theo tâm X
+        # Thứ tự từ trái qua phải theo tâm X (bbox lưu 1 chữ số thập phân nên cho phép lệch 0.1)
         centers = [((it["bbox"][0] + it["bbox"][2]) / 2) for it in rec["danh_sach"]]
-        assert_true(centers == sorted(centers), f"Danh sách chưa sắp xếp trái->phải ở {rec['anh']}")
+        assert_true(
+            all(b >= a - 0.1 for a, b in zip(centers, centers[1:])),
+            f"Danh sách chưa sắp xếp trái->phải ở {rec['anh']}",
+        )
 
         # Các món trùng loại phải được đánh số 1..n theo đúng thứ tự
         by_class: dict[str, List[str]] = {}
@@ -141,8 +144,13 @@ def validate_step1_results() -> str:
 # ================= 2. PROMPT & ACTIONS =================
 
 def test_prompt_actions() -> str:
-    from action.actions import get_standard_categories_for_room
-    from input_prompt import analyze_prompt
+    from action.actions import get_standard_categories_for_room, normalize_detected_categories
+    from input_prompt import (
+        analyze_prompt,
+        extract_budget,
+        extract_style,
+        parse_prompt_actions,
+    )
 
     sample = STEP1_RESULTS[0]
     room = sample["phong"]
@@ -173,6 +181,18 @@ def test_prompt_actions() -> str:
     assert_true(partial["actions"]["add"] == ["decor"], f"add sai: {partial['actions']['add']}")
     assert_true(partial["actions"]["remove"] == ["chair"], f"remove sai: {partial['actions']['remove']}")
     assert_true(partial["detected_categories"] == ["sofa", "coffee_table", "lamp", "chair"], "detected_categories chưa chuẩn hóa")
+
+    # 2.3 Hành vi biên: budget nhỏ, style bị phủ định, mệnh đề chỉ có danh mục
+    assert_true(extract_budget("ngân sách 50000") == 50_000, "budget 50000 bị bỏ qua")
+    assert_true(extract_style("không minimalist") is None, "style bị phủ định vẫn bị nhận")
+    assert_true(
+        parse_prompt_actions("Giữ lại sofa, đèn")["preserve"] == ["sofa"],
+        "mệnh đề chỉ có danh mục không được kế thừa hành động trước",
+    )
+    assert_true(
+        normalize_detected_categories(["Bed", "Door", "Curtain", "Table"]) == ["coffee_table"],
+        "Bed/Door/Curtain phải bị loại bỏ khi chuẩn hóa",
+    )
 
     return "full_redesign + partial_edit đều đúng"
 
