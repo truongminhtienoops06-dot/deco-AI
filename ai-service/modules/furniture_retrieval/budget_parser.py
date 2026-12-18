@@ -25,12 +25,9 @@ def extract_budget_from_prompt(prompt: Optional[str]) -> Optional[int]:
         return int(round(num * 1_000))
 
     # 3. Dạng số tiền lớn viết liền/phân cách (ví dụ: 7000000 hoặc 7.000.000)
-    m_vnd = re.search(r"\b(\d{1,3}(?:[.,]\d{3})+|\d{6,})\s*(?:vnđ|vnd|đ)?\b", text)
+    m_vnd = re.search(r"\b(\d{1,3}(?:[.,]\d{3})+|\d{5,})\s*(?:vnđ|vnd|đ)?\b", text)
     if m_vnd:
         raw_digits = re.sub(r"[.,]", "", m_vnd.group(1))
         if raw_digits.isdigit():
-            val = int(raw_digits)
-            if val >= 100_000:
-                return val
-
+            return int(raw_digits)
     return None

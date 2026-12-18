@@ -13,10 +13,10 @@ CATEGORY_ALIAS_MAP: Dict[str, str] = {
     "sofa": "sofa",
     "decoration": "decor",
     "plant": "decor",
-    "door": "door",
-    "bed": "bed",
-    "curtain": "curtain",
-    "home-appliance": "home_appliance",
+    "door": "",
+    "bed": "",
+    "curtain": "",
+    "home-appliance": "",
 
     # --- Biến thể tiếng Anh / catalog ---
     "storage": "storage",
@@ -40,8 +40,8 @@ CATEGORY_ALIAS_MAP: Dict[str, str] = {
     "decor": "decor",
     "painting": "decor",
     "artwork": "decor",
-    "home_appliance": "home_appliance",
-    "appliance": "home_appliance",
+    "home_appliance": "",
+    "appliance": "",
 
     # --- Biến thể tiếng Việt ---
     "ghế sofa": "sofa",
@@ -77,16 +77,16 @@ CATEGORY_ALIAS_MAP: Dict[str, str] = {
     "cây": "decor",
     "tranh": "decor",
     "trang trí": "decor",
-    "giường ngủ": "bed",
-    "giường": "bed",
-    "rèm cửa": "curtain",
-    "rèm": "curtain",
-    "cửa": "door",
-    "tivi": "home_appliance",
-    "tv": "home_appliance",
-    "tủ lạnh": "home_appliance",
-    "máy lạnh": "home_appliance",
-    "điều hòa": "home_appliance",
+    "giường ngủ": "",
+    "giường": "",
+    "rèm cửa": "",
+    "rèm": "",
+    "cửa": "",
+    "tivi": "",
+    "tv": "",
+    "tủ lạnh": "",
+    "máy lạnh": "",
+    "điều hòa": "",
 }
 
 # Danh mục chuẩn theo từng loại phòng (khớp nhãn room.pt và tên tiếng Anh)

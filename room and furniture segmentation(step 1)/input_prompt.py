@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import re
+import sys
 from typing import Any, Dict, Iterable, List, Optional
 
 from action.actions import (
@@ -9,6 +10,12 @@ from action.actions import (
     extract_detected_categories,
     normalize_detected_categories,
 )
+
+# Dùng một implementation ngân sách duy nhất trong ai-service.
+AI_SERVICE_DIR = Path(__file__).resolve().parents[1] / "ai-service"
+if str(AI_SERVICE_DIR) not in sys.path:
+    sys.path.insert(0, str(AI_SERVICE_DIR))
+from modules.furniture_retrieval.budget_parser import extract_budget_from_prompt
 
 # Từ khóa nhận diện style (khớp furniture_data.csv)
 STYLE_KEYWORDS: Dict[str, List[str]] = {
@@ -59,30 +66,7 @@ _ALIAS_PATTERN = re.compile(
 
 def extract_budget(prompt: Optional[str]) -> Optional[int]:
     """Trích xuất ngân sách (VNĐ) từ prompt."""
-    if not prompt or not prompt.strip():
-        return None
-
-    text = prompt.lower().strip()
-
-    m_trieu = re.search(r"(\d+(?:[.,]\d+)?)\s*(?:triệu|tr)\b", text)
-    if m_trieu:
-        num = float(m_trieu.group(1).replace(",", "."))
-        return int(round(num * 1_000_000))
-
-    m_k = re.search(r"(\d+(?:[.,]\d+)?)\s*k\b", text)
-    if m_k:
-        num = float(m_k.group(1).replace(",", "."))
-        return int(round(num * 1_000))
-
-    m_vnd = re.search(r"\b(\d{1,3}(?:[.,]\d{3})+|\d{6,})\s*(?:vnđ|vnd|đ)?\b", text)
-    if m_vnd:
-        raw_digits = re.sub(r"[.,]", "", m_vnd.group(1))
-        if raw_digits.isdigit():
-            val = int(raw_digits)
-            if val >= 100_000:
-                return val
-
-    return None
+    return extract_budget_from_prompt(prompt)
 
 
 def extract_style(prompt: Optional[str]) -> Optional[str]:
@@ -91,8 +75,13 @@ def extract_style(prompt: Optional[str]) -> Optional[str]:
         return None
     text = prompt.lower()
     for style_name, keywords in STYLE_KEYWORDS.items():
-        if any(kw in text for kw in keywords):
-            return style_name
+        for kw in keywords:
+            match = re.search(rf"(?<!\w){re.escape(kw)}(?!\w)", text)
+            if match:
+                prefix = text[max(0, match.start() - 20):match.start()]
+                if re.search(r"(?:không\s+(?:phải\s+)?|not\s+|no\s+)$", prefix):
+                    continue
+                return style_name
     return None
 
 
@@ -147,16 +136,16 @@ def parse_prompt_actions(prompt: Optional[str]) -> Dict[str, List[str]]:
     if not prompt or not prompt.strip():
         return parsed
 
-    # Tách câu thành các mệnh đề nhỏ theo dấu câu hoặc từ nối
-    clauses = re.split(r"[,;.\n]+|\b(?:và|rồi|đồng thời|nhưng|còn)\b", prompt, flags=re.IGNORECASE)
+    # Chỉ tách theo dấu câu. Một cụm chỉ có tên danh mục không được kế thừa
+    # hành động của mệnh đề trước.
+    clauses = re.split(r"[,;.\n]+", prompt)
 
-    last_action: Optional[str] = None
     for raw_clause in clauses:
         clause = raw_clause.strip()
         if not clause:
             continue
 
-        action = _detect_clause_action(clause) or last_action
+        action = _detect_clause_action(clause)
         if not action:
             continue
 
@@ -165,9 +154,6 @@ def parse_prompt_actions(prompt: Optional[str]) -> Dict[str, List[str]]:
             for cat in cats:
                 if cat not in parsed[action]:
                     parsed[action].append(cat)
-            last_action = action
-        elif _detect_clause_action(clause):
-            last_action = action
 
     return parsed
 
@@ -246,9 +232,6 @@ if __name__ == "__main__":
             "chi_tiet": {"Sofa": 2, "Table": 1, "Lamp": 1, "Plant": 2, "Chair#Stool": 1},
         }
 
-    prompts = input("Nhập các prompt (phân tách bằng dấu phẩy): ").split(",")
-
-    for p in prompts:
-        output = analyze_prompt(prompt=p, step1_result=sample_step1)
-        print("=" * 60)
-        print(json.dumps(output, ensure_ascii=False, indent=2))
+    prompt = input("Nhập prompt: ")
+    output = analyze_prompt(prompt=prompt, step1_result=sample_step1)
+    print(json.dumps(output, ensure_ascii=False, indent=2))

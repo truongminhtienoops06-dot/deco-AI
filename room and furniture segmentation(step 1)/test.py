@@ -17,6 +17,9 @@ VALID_EXT = (".jpg", ".jpeg", ".png", ".webp", ".avif")
 
 
 def main():
+    if not TEST_DIR.is_dir():
+        raise SystemExit(f"Không tìm thấy thư mục ảnh test: {TEST_DIR}")
+
     # Kiểm tra model tồn tại trước khi chạy
     for model_path in (CLS_MODEL, SEG_MODEL):
         if not model_path.is_file():
@@ -29,8 +32,7 @@ def main():
     images = sorted(f for f in TEST_DIR.iterdir() if f.suffix.lower() in VALID_EXT)
 
     if not images:
-        print(f"Không tìm thấy ảnh nào trong: {TEST_DIR}")
-        raise SystemExit
+        raise SystemExit(f"Không tìm thấy ảnh nào trong thư mục: {TEST_DIR}")
 
     results = []
     for path in images:
@@ -49,12 +51,13 @@ def main():
             for xyxy, c, conf_val in zip(boxes_xyxy, boxes_cls, boxes_conf):
                 cls_id = int(c)
                 cls_name = s.names[cls_id]
-                x_center = (xyxy[0] + xyxy[2]) / 2
+                bbox = [round(v, 1) for v in xyxy]
+                x_center = round((bbox[0] + bbox[2]) / 2, 1)
                 detections.append({
                     "cls_id": cls_id,
                     "loai": cls_name,
                     "do_tin_cay": round(float(conf_val), 3),
-                    "bbox": [round(v, 1) for v in xyxy],
+                    "bbox": bbox,
                     "x_center": x_center,
                 })
 
