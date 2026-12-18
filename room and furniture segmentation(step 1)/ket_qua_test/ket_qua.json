@@ -1600,23 +1600,12 @@
         "do_tin_cay_phong": 1.0,
         "so_noi_that": 4,
         "chi_tiet": {
-            "Door": 1,
             "Decoration": 1,
+            "Door": 1,
             "Chair#Stool": 1,
             "Cabinet#Shelf": 1
         },
         "danh_sach": [
-            {
-                "ten": "Door",
-                "loai": "Door",
-                "do_tin_cay": 0.304,
-                "bbox": [
-                    30.8,
-                    182.3,
-                    141.5,
-                    425.0
-                ]
-            },
             {
                 "ten": "Decoration",
                 "loai": "Decoration",
@@ -1626,6 +1615,17 @@
                     181.8,
                     141.6,
                     426.7
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.304,
+                "bbox": [
+                    30.8,
+                    182.3,
+                    141.5,
+                    425.0
                 ]
             },
             {
