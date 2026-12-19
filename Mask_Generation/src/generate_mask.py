@@ -25,8 +25,17 @@ def load_data():
 
 
 def create_polygon_mask(region, height, width):
-    if not region or len(region) < 3:
+    if not isinstance(region, list) or len(region) < 3:
         raise ValueError("Invalid allowed_region.")
+
+    for point in region:
+        if len(point) != 2:
+            raise ValueError("Each point must contain x and y.")
+
+        x, y = map(float, point)
+
+        if not (0 <= x <= 1 and 0 <= y <= 1):
+            raise ValueError("Coordinates must be between 0 and 1.")
 
     points = np.array([
         [
@@ -36,13 +45,11 @@ def create_polygon_mask(region, height, width):
         for x, y in region
     ], dtype=np.int32)
 
-    if np.any(points < 0) or np.any(points[:, 0] >= width) or np.any(points[:, 1] >= height):
-        raise ValueError("Region coordinates must be between 0 and 1.")
-
     mask = np.zeros((height, width), dtype=np.uint8)
     cv2.fillPoly(mask, [points], 255)
 
     return mask
+
 
 
 def main():
