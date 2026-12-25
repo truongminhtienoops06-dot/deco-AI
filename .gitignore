@@ -1,0 +1,54 @@
+# === Python & Packaging ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Virtual Environments ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Environment Variables & Secrets ===
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
+
+# === Jupyter Notebook ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# === Model Checkpoints & Weights (Google Drive) ===
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+models/*
+!models/README.md
+
+# === Large Datasets & Outputs ===
+data/raw/
+data/processed/
+raw_pictures/
+output/
+results/sample_outputs/
+results/**/*.npy
+*.npy
+*.npz
+*.h5
+
+# === IDE & OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

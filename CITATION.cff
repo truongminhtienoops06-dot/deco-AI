@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "InteriorAI: AI-Powered Interior Design and Furniture Recommendation System"
+type: software
+authors:
+  - family-names: "<Ho_1>"
+    given-names: "<Ten_1>"
+  - family-names: "<Ho_2>"
+    given-names: "<Ten_2>"
+  - family-names: "<Ho_3>"
+    given-names: "<Ten_3>"
+  - family-names: "<Ho_4>"
+    given-names: "<Ten_4>"
+  - family-names: "<Ho_5>"
+    given-names: "<Ten_5>"
+version: 1.0.0
+date-released: 2026-12-21
+url: "https://github.com/<org-or-user>/InteriorAI"
+license: MIT
